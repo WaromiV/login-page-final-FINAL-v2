@@ -35,15 +35,19 @@ no npm. no build. no dependencies. one file. 1500 lines of handwritten regret.
 ## faq
 
 **is my data safe?**
+
 there is no data. there was never a database.
 
 **why does the onlyfans button—**
+
 click it 55 times and find out. bring $360 quadrillion
 
 **can i actually log in?**
+
 yes. 7 ways. finding them is the game
 
 **why**
+
 yes
 
 ## screenshots
