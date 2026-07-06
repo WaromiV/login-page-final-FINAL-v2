@@ -7,6 +7,8 @@ the most secure login page ever made. 21 ways to log in. 0 of them work. also 7 
 ![potato: certified](https://img.shields.io/badge/potato-certified-yellow)
 ![css: too much](https://img.shields.io/badge/css-too%20much-ff69b4)
 
+idea from [this reddit post](https://www.reddit.com/r/vibecoding/comments/1uo27p5/told_claude_to_add_a_few_more_login_methods_what/), we just took it too far.
+
 ## what is this
 
 u know that meme with "Login with a Potato" and "Login with your mom"?? this is that but it WORKS. every button does something. none of them log you in. except the ones that do.
